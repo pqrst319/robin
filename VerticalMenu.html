@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Vertical Menu</title>
+
+    <link rel="stylesheet" href="vertical-menu.css">
+    <style>
+        p{
+            line-height: 3px;
+            font-family: yellowtail;
+        }
+        .line{
+            line-height: 2;
+        }
+        
+
+    </style>
+</head>
+<body>
+
+    <div class = "sidenav">
+<a href="index.html">Home</a>
+<a href="#">XXXX</a>
+<a href="#">XXXX</a>
+<a href="#">XXXX</a>
+    </div>
+    <div class="main">
+        <h1>How to Create Vertical Left Menu</h1>
+        <h2>CSS File</h2>
+    <p><b style="font-family: monospace">.sidenav {</b></p>
+            <p><code>height: 100px;</code> </p>
+            <p><code>width: 160px;</code></p>
+            <p><code>postion: fixed</code></p>
+            <p><code>z-index: 1</code></p> 
+            <p><code>top: 0;</code></p>
+            <p><code>left: 0;</code></p>
+            <p><code>background-color: #111;</code></p>
+            <p><code>overflow-x: hidden;</code></p>
+            <p><code>padding-top: 20px</code></p>
+            <p><b style="font-family: monospace">}</b></p>
+            <p><b style="font-family: monospace">.sidenav a {</b></p>
+                <p><code>padding: 6px 8px 6px 16px;</code></p>
+                 <p><code>text-decoration:none;</code></p>
+                <p><code>font-size: 25px;</code></p>
+                <p><code>color: #818181;</code></p>
+                <p><code>display:block;</code></p>
+                <p><b style="font-family: monospace">}</b></p>
+            <p><b style="font-family: monospace">.sidenav a: hover {</b></p>
+                <p><code>color: f1f1f1;</code></p>
+            <p><b style="font-family: monospace">}</b></p>
+
+            <p><b style="font-family: monospace">.main {</b></p>
+                <p><code>margin-left: 160px;</code></p>
+                <P><code>padding: 0px 10px;</code></P>
+            <p><b style="font-family: monospace">}</b></p>
+            <p><code>@ main and (max height: 450px){</code></p>
+            <p><code>.sidenav {padding-top: 15px;}</code></p>
+            <p><code>.sidenav a {font-size: 18px;}</code></p>
+            <p><b style="font-family: monospace;">}</b></p>
+
+            <h2>Inside Body Tag</h2>
+            <p> &lt;div class = 'sidenav'></p>
+<p> &lt;a href = "#">Home &lt;a></p>
+<p> &lt;a href = "#">Service &lt;a></p>
+<p> &lt;a href = "#">Client &lt;a></p>
+<p> &lt;a href = "#">Contact &lt;a></p>
+<p>&lt;/div></p>
+<p> &lt; div class = "main"></p>
+<p class="line">&lt;p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate sed dignissimos necessitatibus laudantium. Numquam, rerum illum non a beatae nisi?&lt/p></P>
+<p>&lt;div></p>
+
+
+
+    </div>
+    
+</body>
+</html>.

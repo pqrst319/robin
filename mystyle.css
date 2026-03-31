@@ -1,0 +1,87 @@
+@font-face{
+    font-family: roboto;
+    src: url(/fonts/Roboto-Regular.ttf);
+}
+p{
+    font-family: roboto;
+}
+.test{
+    background-color: rgb(196, 212, 236);
+    text-align: center;
+}
+/* .topnav{
+    background-color: #333;
+    overflow: hidden;
+}
+.topnav a {
+    float: left;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+} */
+
+.sidenav a:hover{
+    background-color: #f1f1f1;
+}
+
+/* .topnav a.active {
+    background-color: #04aa6d;
+    color: white; */
+
+.borders{
+    border-style: dotted;
+    border-width: 3 px;
+    border-color: rgb(0, 5, 0);
+    display: block;
+    /* padding-top: 500 px; */
+    background-color: rgb(255, 0, 200);
+    /* margin-left: 90px; */
+    padding-left: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    }
+.sidenav {
+    height: 100%;
+
+    width: 175px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left:0;
+    background-color: #111;
+    overflow-x: hidden;
+    padding-top: 20px;
+}
+.sidenav a { 
+    padding: 6px 8px 6px 16px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+}
+/* changes color of alphabet */
+.sidenav a:hover {
+    color:#070a01; 
+}
+.main{
+    margin-left: 170px;
+    padding: 0px 10px;
+}
+@media screen and (max-height: 450px){
+    .sidenav {padding-top:15px;}
+    .sidenav a {font-size: 18px;}
+}
+
+.mar{
+    border-style: dotted;
+    border-width: 3 px;
+    border-color: green;
+    display: block;
+    padding-top: 500 px
+    margin-left: 30px;
+}
+
+
+    
